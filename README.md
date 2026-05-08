@@ -28,5 +28,8 @@ A simple Python tool that automatically organizes files into folders based on th
 - Add undo option
 - Add logging
 
+## Status
+Currently under development and improving step by step.
+
 ## Author
 Nikhil Tiwari
